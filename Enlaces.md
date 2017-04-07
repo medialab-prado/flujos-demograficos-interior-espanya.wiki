@@ -23,4 +23,9 @@ http://www.carloscorcoles.com/taller_de_periodismo_de_datos/experimento_i_m_60/ 
 TitanPad:
 https://titanpad.com/tNKz8dC8gb
 
+Artículo de La Sexta relativo a despoblación:
+[http://www.lasexta.com/programas/salvados/noticias/interactivo-este-mapa-espana-deshabitada-hay-riesgo-que-pueblo-desaparezca_2017030758bebf6c0cf2894da466a6b9.html](http://www.lasexta.com/programas/salvados/noticias/interactivo-este-mapa-espana-deshabitada-hay-riesgo-que-pueblo-desaparezca_2017030758bebf6c0cf2894da466a6b9.html)
+
+Artículo de El confidencial relativo a la despoblación:
+[http://www.elconfidencial.com/espana/2017-01-06/espana-pierde-habitantes-despoblacion_1310809/](http://www.elconfidencial.com/espana/2017-01-06/espana-pierde-habitantes-despoblacion_1310809/)
 
