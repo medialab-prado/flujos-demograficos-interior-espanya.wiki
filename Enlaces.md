@@ -20,5 +20,7 @@ http://www.carloscorcoles.com/taller_de_periodismo_de_datos/experimento_i_m/ (di
 
 http://www.carloscorcoles.com/taller_de_periodismo_de_datos/experimento_i_m_60/ (diagrama de Sankey, inmigración en Málaga, población mayor de 60 años)
 
+TitanPad:
+https://titanpad.com/tNKz8dC8gb
 
 
